@@ -20,7 +20,14 @@ Assembled robot, front
 Inside: main board, battery and touch sensor
 
 
-<img src="Images/main_board_closeup.jpg" width="30%" alt="Main board close-up">
+
+
+<img width="300" height="400" alt="768910" src="https://github.com/user-attachments/assets/80157794-c449-410c-a344-be10862d0bbc" />
+<img width="300" height="400" alt="768909" src="https://github.com/user-attachments/assets/d80212f2-5ab6-42ab-9d60-6d7995890662" />
+<img width="300" height="400" alt="main_board_closeup" src="https://github.com/user-attachments/assets/d16eed40-d5a8-4742-948e-ec54c1bc0249" />
+
+
+Main board close-up
 </p>
 
 ## Evidence index
