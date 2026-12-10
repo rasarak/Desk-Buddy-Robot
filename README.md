@@ -89,6 +89,14 @@ Where each required item is in this repository.
 | TTP223 touch | D4 |
 
 ## Simulation
+<img width="747" height="322" alt="Screenshot 2026-12-10 170515" src="https://github.com/user-attachments/assets/c5fd3943-aeed-469f-a08f-5be146a294dc" />
+
+
+
+
+
+
+
 
 KiCad 10 SPICE (ngspice) transient simulations of the power chain (battery → MT3608 → AMS1117) and the charger's small circuits (LEDs, USB-C CC resistors, DW01A filter). The rail voltages and charger values agree with the hand calculations within about 1 %; the battery current is about 12 % higher in the simulation because the switch model has more loss than a real MT3608. The simulation also showed that the battery current at motor start (3.65 A peak) is above the L1 rating and the DW01A limit, which led to the firmware soft start (Fault Log F-03). Report: [SPICE_Results.pdf](Simulation/SPICE_Results.pdf).
 
