@@ -65,12 +65,12 @@ Where each required item is in this repository.
 | Charger rev A | 35 × 25 mm | 1 | TP4056 (600 mA), DW01A + 2 × AO3400A protection, USB-C, red/green LEDs |
 
 
-<img width="746" height="322" alt="491024de-5582-4d27-ab19-1c60de3d2b9a" src="https://github.com/user-attachments/assets/e3493d4a-36fd-4e58-8b1a-5bd02acf9eca" />
+<img width="746" height="400" alt="491024de-5582-4d27-ab19-1c60de3d2b9a" src="https://github.com/user-attachments/assets/e3493d4a-36fd-4e58-8b1a-5bd02acf9eca" />
 
 
 
 
-<img width="746" height="322" alt="Screenshot 2026-12-10 165346" src="https://github.com/user-attachments/assets/82c6860f-74af-4967-adf6-290c89ebbe17" />
+<img width="746" height="400" alt="Screenshot 2026-12-10 165346" src="https://github.com/user-attachments/assets/82c6860f-74af-4967-adf6-290c89ebbe17" />
 
 
 ### Power path
