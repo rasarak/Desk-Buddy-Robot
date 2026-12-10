@@ -22,11 +22,11 @@ Inside: main board, battery and touch sensor
 
 
 
-<img width="3000" height="2122" alt="768910" src="https://github.com/user-attachments/assets/80157794-c449-410c-a344-be10862d0bbc" />
+<img width="700" height="600" alt="768910" src="https://github.com/user-attachments/assets/80157794-c449-410c-a344-be10862d0bbc" />
 
 
-<img width="500" height="600" alt="768909" src="https://github.com/user-attachments/assets/d80212f2-5ab6-42ab-9d60-6d7995890662" />
-<img width="500" height="600" alt="main_board_closeup" src="https://github.com/user-attachments/assets/d16eed40-d5a8-4742-948e-ec54c1bc0249" />
+<img width="400" height="500" alt="768909" src="https://github.com/user-attachments/assets/d80212f2-5ab6-42ab-9d60-6d7995890662" />
+<img width="400" height="500" alt="main_board_closeup" src="https://github.com/user-attachments/assets/d16eed40-d5a8-4742-948e-ec54c1bc0249" />
 
 
 Main board close-up
