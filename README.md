@@ -50,8 +50,8 @@ Where each required item is in this repository.
 
 
 
+<img width="3000" height="2122" alt="Screenshot 2026-12-10 165346" src="https://github.com/user-attachments/assets/82c6860f-74af-4967-adf6-290c89ebbe17" />
 
-<img width="1367" height="746" alt="messageImage_1796816989018" src="https://github.com/user-attachments/assets/05c65245-57d0-4a31-993d-a2363e785168" />
 
 ### Power path
 
