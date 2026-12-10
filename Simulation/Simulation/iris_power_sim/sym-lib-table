@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "iris_sim")(type "KiCad")(uri "${KIPRJMOD}/iris_sim.kicad_sym")(options "")(descr "IRIS simulation symbols"))
+)

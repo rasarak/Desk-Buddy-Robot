@@ -1,0 +1,81 @@
+* IRIS robot - simplified simulation models for KiCad / ngspice
+* These are behavioural models written for this project from datasheet values.
+* They are NOT vendor models.
+
+* ---------------------------------------------------------------------------
+* 1S LiPo battery: 3.7 V nominal, 0.15 ohm internal resistance.
+.subckt LIPO_1S P N
+V1 a N 3.7
+R1 a P 0.15
+.ends LIPO_1S
+
+* ---------------------------------------------------------------------------
+* Motor load on VM: 0.3 A (motors running), stepping to 0.9 A at 400 us
+* (all four motors starting).
+.subckt MOTOR_LOAD P N
+I1 P N PWL(0 0.3 400u 0.3 400.5u 0.9 1 0.9)
+.ends MOTOR_LOAD
+
+* ---------------------------------------------------------------------------
+* MT3608 step-up converter (simplified behavioural model)
+* - fixed 1.2 MHz clock, on-time 0.5 us (duty 60 %)
+* - the switch turns on only while FB < 0.6 V (pulse skipping regulation)
+* - switch current limit 4 A, R_DS(on) 80 mohm, 100 pF switch-node capacitance
+* Pins: SW GND FB EN IN NC
+.subckt MT3608_BEH SW GND FB EN IN NC
+Vclk clk GND PULSE(0 1 0 5n 5n 495n 833n)
+* smooth (continuous) control: clock x FB comparator x current limit x enable
+Bctl gr GND V = V(clk,GND) * 0.5*(1 - tanh((V(FB,GND) - 0.6)/0.001)) * 0.5*(1 - tanh((I(Vsns) - 4)/0.05)) * 0.5*(1 + tanh((V(EN,GND) - 1.2)/0.05))
+Rg gr gate 1k
+Cg gate GND 5p
+Vsns SW swi 0
+* smooth switch: conductance from gate (0..1) -> R_DS(on) 80 mohm, off 10 Mohm
+Bsw swi GND I = V(swi,GND) * (12.5 * min(max(V(gate,GND), 0), 1) + 1e-7)
+Csw swi GND 100p
+Rq IN GND 37k
+Rfb FB GND 1G
+Rnc NC GND 1G
+.ends MT3608_BEH
+
+* ---------------------------------------------------------------------------
+* SS34 Schottky diode (3 A, 40 V), Vf about 0.38 V at 1 A, 0.47 V at 3 A
+.subckt SS34_D A K
+D1 A K DSS34
+.model DSS34 D(Is=5u Rs=30m N=1.1 Cjo=300p M=0.5 Vj=0.5 Bv=40 Ibv=1m)
+.ends SS34_D
+
+* ---------------------------------------------------------------------------
+* AMS1117-5.0 LDO (simplified): Vout = min(5.0 V, Vin - 1.1 V dropout),
+* 5 mA ground current. Pins: GND VO VI
+.subckt AMS1117_5_BEH GND VO VI
+Bo vo1 GND V = min(5.0, max(V(VI,GND) - 1.1, 0))
+Vs vo1 vo2 0
+Ro vo2 VO 0.05
+Bi VI GND I = I(Vs) + 0.005*min(max(V(VI,GND)/2, 0), 1)
+.ends AMS1117_5_BEH
+
+* ---------------------------------------------------------------------------
+* USB-C 5 V supply (VBUS), turns on in 10 us
+.subckt USB_5V P N
+V1 a N PWL(0 0 10u 5)
+R1 a P 0.05
+.ends USB_5V
+
+* ---------------------------------------------------------------------------
+* Battery 4.2 V with a 1 us, +1 V spike at 100 us (noise from motor current)
+.subckt BAT_SPIKE P N
+V1 a N PWL(0 0 10u 4.2 100u 4.2 100.2u 5.2 101u 5.2 101.2u 4.2 1 4.2)
+R1 a P 0.05
+.ends BAT_SPIKE
+
+* ---------------------------------------------------------------------------
+* 0805 LEDs: red Vf about 1.9 V and green about 2.3 V at 3 mA
+.subckt LED_RED A K
+D1 A K DRED
+.model DRED D(Is=1e-20 N=1.8 Rs=2 Cjo=20p)
+.ends LED_RED
+
+.subckt LED_GREEN A K
+D1 A K DGRN
+.model DGRN D(Is=1e-22 N=2.0 Rs=5 Cjo=20p)
+.ends LED_GREEN
