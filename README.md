@@ -6,7 +6,7 @@ Electronics Circuits Laboratory 091013107 – Project 2: Student PCB Project.
 
 <p>
 
-  <img width="300" height="450" alt="772263" src="https://github.com/user-attachments/assets/41cc093c-79ea-464d-8c92-543f40863335" />
+  <img width="300" height="400" alt="772263" src="https://github.com/user-attachments/assets/41cc093c-79ea-464d-8c92-543f40863335" />
 <img width="300" height="400" alt="771189" src="https://github.com/user-attachments/assets/f6a31d8b-b616-434f-8cd5-d5e9b116be24" />
 
 Assembled robot, front
