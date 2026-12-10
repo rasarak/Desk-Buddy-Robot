@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "n20robot")(type "KiCad")(uri "${KIPRJMOD}/n20robot.kicad_sym")(options "")(descr "IRIS project symbols"))
+)

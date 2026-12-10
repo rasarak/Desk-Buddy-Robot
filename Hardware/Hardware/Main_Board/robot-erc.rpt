@@ -1,0 +1,30 @@
+ERC report (2026-12-09T19:45:28, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[ground_pin_not_ground]: Pin Vss not connected to ground net
+    ; warning
+    @(6600 mils, 4900 mils): Symbol U3 Pin 9 [Vss, Power input, Line]
+[footprint_link_issues]: Footprint 'TO-220-15_P2.54x2.54mm_StaggerOdd_Lead4.58mm_Vertical' not found in library 'Package_TO_SOT_THT'
+    ; warning
+    @(6600 mils, 5600 mils): Symbol U3 [L298N]
+[lib_symbol_mismatch]: Symbol 'L298N' doesn't match copy in library 'Driver_Motor'
+    ; warning
+    @(6600 mils, 5600 mils): Symbol U3 [L298N]
+[ground_pin_not_ground]: Pin Vss not connected to ground net
+    ; warning
+    @(10400 mils, 4900 mils): Symbol U4 Pin 9 [Vss, Power input, Line]
+[footprint_link_issues]: Footprint 'TO-220-15_P2.54x2.54mm_StaggerOdd_Lead4.58mm_Vertical' not found in library 'Package_TO_SOT_THT'
+    ; warning
+    @(10400 mils, 5600 mils): Symbol U4 [L298N]
+[lib_symbol_mismatch]: Symbol 'L298N' doesn't match copy in library 'Driver_Motor'
+    ; warning
+    @(10400 mils, 5600 mils): Symbol U4 [L298N]
+
+ ** ERC messages: 6  Errors 0  Warnings 6
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
