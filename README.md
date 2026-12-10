@@ -7,7 +7,7 @@ Electronics Circuits Laboratory 091013107 – Project 2: Student PCB Project.
 <p>
 
   <img width="200" height="300" alt="772263" src="https://github.com/user-attachments/assets/41cc093c-79ea-464d-8c92-543f40863335" />
-<img width="200" height="400" alt="771189" src="https://github.com/user-attachments/assets/f6a31d8b-b616-434f-8cd5-d5e9b116be24" />
+<img width="200" height="300" alt="771189" src="https://github.com/user-attachments/assets/f6a31d8b-b616-434f-8cd5-d5e9b116be24" />
 
 <img src="Images/robot_front.jpg" width="30%" alt="Assembled robot, front">
 <img src="Images/robot_inside_assembled.jpg" width="30%" alt="Inside: main board, battery and touch sensor">
