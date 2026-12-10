@@ -44,7 +44,14 @@ Where each required item is in this repository.
 | Main controller v2.1 | 100 × 50 mm | 2 | XIAO ESP32-S3 Sense, MT3608 boost, AMS1117-5.0, 2 × L298N, headers for OLED / MPU6050 / TTP223 |
 | Charger rev A | 35 × 25 mm | 1 | TP4056 (600 mA), DW01A + 2 × AO3400A protection, USB-C, red/green LEDs |
 
-![System block diagram](Documentation/Block_Diagram.png)
+
+<img width="3000" height="2122" alt="491024de-5582-4d27-ab19-1c60de3d2b9a" src="https://github.com/user-attachments/assets/e3493d4a-36fd-4e58-8b1a-5bd02acf9eca" />
+
+
+
+
+
+<img width="1367" height="746" alt="messageImage_1796816989018" src="https://github.com/user-attachments/assets/05c65245-57d0-4a31-993d-a2363e785168" />
 
 ### Power path
 
