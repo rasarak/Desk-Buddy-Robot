@@ -1,0 +1,41 @@
+digraph G {
+  rankdir=LR; splines=spline; nodesep=0.35; ranksep=0.55; pad=0.3;
+  graph [fontname="DejaVu Sans", fontsize=13, labelloc=t, label=<<B>Desk Buddy Robot (IRIS) – system block diagram</B>>];
+  node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#334155", penwidth=1.6, fontname="DejaVu Sans", fontsize=11, margin="0.18,0.10"];
+  edge [color="#334155", penwidth=1.4, fontname="DejaVu Sans", fontsize=9, arrowsize=0.7];
+
+  usb  [label=<<B>USB-C 5 V</B><BR/><FONT POINT-SIZE="9">charging input</FONT>>, fillcolor="#f1f5f9"];
+  subgraph cluster_chg { label=<<B>Charger board (PCB 2)</B>>; fontsize=11; style="rounded,dashed"; color="#94a3b8";
+    tp4056 [label=<<B>TP4056</B><BR/><FONT POINT-SIZE="9">1S charger, 600 mA</FONT>>];
+    dw01   [label=<<B>DW01A + 2× AO3400A</B><BR/><FONT POINT-SIZE="9">over/under-voltage,<BR/>over-current protection</FONT>>];
+  }
+  bat  [label=<<B>Li-ion battery</B><BR/><FONT POINT-SIZE="9">3.7 V, 3000 mAh</FONT>>, fillcolor="#f1f5f9"];
+  sw   [label=<<B>Power switch</B><BR/><FONT POINT-SIZE="9">J7</FONT>>, fillcolor="#f1f5f9"];
+  subgraph cluster_main { label=<<B>Main board v2.1 (PCB 1)</B>>; fontsize=11; style="rounded,dashed"; color="#94a3b8";
+    mt   [label=<<B>MT3608 boost</B><BR/><FONT POINT-SIZE="9">VBAT → VM 7.0 V</FONT>>, fillcolor="#fff7ed"];
+    ams  [label=<<B>AMS1117-5.0</B><BR/><FONT POINT-SIZE="9">VM → 5 V</FONT>>, fillcolor="#fff7ed"];
+    l298 [label=<<B>2× L298N</B><BR/><FONT POINT-SIZE="9">4 H-bridge channels</FONT>>];
+    xiao [label=<<B>XIAO ESP32-S3 Sense</B><BR/><FONT POINT-SIZE="9">controller, Wi-Fi, 3.3 V</FONT>>, fillcolor="#eff6ff"];
+  }
+  mot  [label=<<B>4× N20 motors</B>>, fillcolor="#f1f5f9"];
+  oled [label=<<B>SH1106 OLED 1.3"</B><BR/><FONT POINT-SIZE="9">face / clock / weather</FONT>>, fillcolor="#f1f5f9"];
+  mpu  [label=<<B>MPU6050 (GY-521)</B><BR/><FONT POINT-SIZE="9">tilt / shake</FONT>>, fillcolor="#f1f5f9"];
+  ttp  [label=<<B>TTP223</B><BR/><FONT POINT-SIZE="9">touch</FONT>>, fillcolor="#f1f5f9"];
+  wifi [label=<<B>Wi-Fi services</B><BR/><FONT POINT-SIZE="9">NTP time, OpenWeather</FONT>>, shape=box, style="rounded,dashed", color="#64748b"];
+
+  usb -> tp4056 [label="5 V"];
+  tp4056 -> bat [label="charge"];
+  bat -> dw01 [label="B+ / B−", dir=both];
+  dw01 -> sw [label="OUT (J6)", color="#c2410c"];
+  sw -> mt [label="VBAT", color="#c2410c"];
+  mt -> l298 [label="VM 7 V", color="#c2410c"];
+  mt -> ams [label="VM", color="#c2410c"];
+  ams -> xiao [label="5 V (via D2)", color="#c2410c"];
+  ams -> l298 [label="5 V logic", color="#c2410c"];
+  l298 -> mot [label="M1–M4"];
+  xiao -> l298 [label="8× PWM (D0–D3, D5, D8–D10)", color="#1d4ed8"];
+  xiao -> oled [label="I²C D6/D7 + 3V3", color="#1d4ed8"];
+  xiao -> mpu  [label="I²C D6/D7 + 3V3", color="#1d4ed8"];
+  ttp -> xiao  [label="D4", color="#1d4ed8"];
+  xiao -> wifi [style=dashed, dir=both, color="#64748b"];
+}
