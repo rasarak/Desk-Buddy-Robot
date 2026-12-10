@@ -1,3 +1,5 @@
+<img width="747" height="320" alt="Screenshot 2026-12-10 170542" src="https://github.com/user-attachments/assets/c95c567c-bd1f-4221-ba49-3d7307447ca2" />
+<img width="747" height="320" alt="Screenshot 2026-12-10 170542" src="https://github.com/user-attachments/assets/64815b60-9e65-474e-9c14-eaac69f26ea8" />
 # Desk Buddy Robot (IRIS)
 
 A small 4-wheel desk companion robot. It wanders around a tabletop, reacts to touch, tilt and shake, shows animated eyes on an OLED, and displays the time and local weather. The project has two PCBs designed in KiCad: the **main controller board (v2.1)** and a **TP4056 + DW01A charger board (rev A)**.
@@ -90,6 +92,17 @@ Where each required item is in this repository.
 
 ## Simulation
 <img width="747" height="322" alt="Screenshot 2026-12-10 170515" src="https://github.com/user-attachments/assets/c5fd3943-aeed-469f-a08f-5be146a294dc" />
+
+<img width="746" height="322" alt="Screenshot 2026-12-10 170600" src="https://github.com/user-attachments/assets/82a3d710-3086-4c6c-92e3-8af6b04568a8" />
+
+<img width="747" height="320" alt="Screenshot 2026-12-10 170542" src="https://github.com/user-attachments/assets/d67fbb8c-42f4-4c10-9672-062b44bc0650" />
+
+<img width="746" height="322" alt="Screenshot 2026-12-10 170600" src="https://github.com/user-attachments/assets/34818ae7-24a5-417c-8bd0-e51695290616" />
+
+<img width="746" height="322" alt="Screenshot 2026-12-10 170614" src="https://github.com/user-attachments/assets/b2e60b33-bd72-4607-8695-f029c72cd35e" />
+
+
+
 
 
 
