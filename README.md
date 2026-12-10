@@ -22,7 +22,7 @@ Inside: main board, battery and touch sensor
 
 
 
-<img width="500" height="400" alt="768910" src="https://github.com/user-attachments/assets/80157794-c449-410c-a344-be10862d0bbc" />
+<img width="3000" height="2122" alt="768910" src="https://github.com/user-attachments/assets/80157794-c449-410c-a344-be10862d0bbc" />
 
 
 <img width="300" height="400" alt="768909" src="https://github.com/user-attachments/assets/d80212f2-5ab6-42ab-9d60-6d7995890662" />
