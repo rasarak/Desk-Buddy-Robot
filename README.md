@@ -5,12 +5,18 @@ A small 4-wheel desk companion robot. It wanders around a tabletop, reacts to to
 Electronics Circuits Laboratory 091013107 – Project 2: Student PCB Project.
 
 <p>
-Assembled robot, front
   
   <img width="200" height="250" alt="772263" src="https://github.com/user-attachments/assets/41cc093c-79ea-464d-8c92-543f40863335" />
 <img width="200" height="300" alt="771189" src="https://github.com/user-attachments/assets/f6a31d8b-b616-434f-8cd5-d5e9b116be24" />
 
 Assembled robot, front
+
+
+
+
+<img width="300" height="400" alt="771188" src="https://github.com/user-attachments/assets/76aa60fa-7b0c-427e-90dc-c93af1a5c2e3" />
+<img width="300" height="400" alt="robot_inside_assembled" src="https://github.com/user-attachments/assets/a0c11568-4f16-4a45-a9fc-6347c301b547" />
+
 <img src="Images/robot_inside_assembled.jpg" width="30%" alt="Inside: main board, battery and touch sensor">
 <img src="Images/main_board_closeup.jpg" width="30%" alt="Main board close-up">
 </p>
